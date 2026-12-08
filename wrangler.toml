@@ -6,3 +6,7 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "28cfefff2f6347eeaaa18c51a730dd06"
+
+[observability.logs]
+enabled = true
+invocation_logs = true
